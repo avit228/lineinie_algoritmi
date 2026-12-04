@@ -3,6 +3,7 @@
 * Вариант 1                   *
 * Витвинова Альвина           *
 ******************************/
+
 #include <iostream>
 #include <iomanip>
 #include <cmath>

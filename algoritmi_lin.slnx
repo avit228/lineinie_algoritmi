@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="algoritmi_lin/algoritmi_lin.vcxproj" />
+  <Project Path="algoritmi_lin/algoritmi_lin.vcxproj" Id="2393492d-8523-45fa-aace-408cfb7cc06c" />
 </Solution>
